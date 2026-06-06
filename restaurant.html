@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./tailwind.config.js">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./rooms.html">
+    <title>restaran</title>
+</head>
+
+<body>
+    <header>
+        <div class="container mx-auto w-[90%] max-w-[100%]">
+            <div class="navbar text-[#1e2d24]">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="-1"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow  text-black">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a>About</a></li>
+                            <li><a href="./index.html">Rooms</a></li>
+                            <li><a href="./index.html">Restaurant</a></li>
+                            <li><a>Conference hall</a></li>
+                            <li><a>Contacts</a></li>
+
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-xl">BankHotel</a>
+                </div>
+                <div class="navbar-center hidden md:flex">
+                    <ul class="menu menu-horizontal px-1 md:gap-[50px]">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a>About</a></li>
+                        <li><a>Rooms</a></li>
+                        <li><a>Restaurant</a></li>
+                        <li><a>Conference hall</a></li>
+                        <li><a>Contacts</a></li>
+
+                    </ul>
+                </div>
+                <div class="navbar-end">
+                    <a class="btn hidden md:block">+38 032 297 50 20</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="bg-[#1B3B36]">
+        <section class="bg-[#1B3B36] text-[#FBF9F4] py-16 font-sans overflow-hidden">
+            <div class="mx-auto w-[90%] max-w-[100%]">
+
+                <div class="hidden lg:grid grid-cols-12 gap-8 items-start mb-16">
+                    <div class="col-span-7" data-aos="fade-up">
+                        <h2 class="text-6xl font-serif text-[#F5A623] leading-none mb-12">"Safe" restaurant</h2>
+                        <h3 class="text-xl font-serif text-gray-300">One Of A Kind</h3>
+                    </div>
+                    <div class="col-span-4 col-start-9 space-y-6" data-aos="fade-up">
+                        <div class="flex justify-end pr-12">
+                            <div class="w-16 h-16 border border-gray-600 rounded-full flex items-center justify-center">
+                                <span class="text-[#F5A623] text-sm animate-spin [animation-duration:10s]">★</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-300 leading-relaxed font-light">
+                            Bank Hotel proudly welcomes you to the Safe Restaurant, a place where you will wish you
+                            could stay every day. The restaurant offers a unique menu developed by the team of
+                            professionals led by chef Maks Himutsaev. The wine list with more than 250 items, the
+                            outstanding service, and the unforgettable atmosphere.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="block lg:hidden space-y-6 mb-12" data-aos="fade-up">
+                    <h2 class="text-4xl font-serif text-[#F5A623] leading-tight">"Safe" <br> restaurant</h2>
+                    <h3 class="text-lg font-serif text-gray-300 pt-2">One Of A Kind</h3>
+                    <div class="flex justify-end pt-4">
+                        <div
+                            class="w-14 h-14 border border-gray-600 rounded-full flex items-center justify-center bg-white/5">
+                            <span class="text-[#F5A623] text-xs animate-spin [animation-duration:10s]">★</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-300 leading-relaxed font-light pt-2">
+                        Bank Hotel proudly welcomes you to the Safe Restaurant, a place where you will wish you could
+                        stay every day. The restaurant offers a unique menu developed by the team of professionals led
+                        by chef Maks Himutsaev. The wine list with more than 250 items, the outstanding service, and the
+                        unforgettable atmosphere.
+                    </p>
+                </div>
+
+                <div class="hidden lg:grid grid-cols-12 gap-6 items-start mb-20" data-aos="fade-up">
+                    <div class="col-span-8 overflow-hidden rounded-sm group">
+                        <img src="./img/image (9).png" alt="Restaurant"
+                            class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                    </div>
+                    <div class="col-span-4 pt-12 overflow-hidden rounded-sm group">
+                        <img src="./img/image (10).png" alt="Restaurant"
+                            class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                    </div>
+                </div>
+
+                <div class="block lg:hidden mb-12 overflow-hidden rounded-sm group" data-aos="fade-up">
+                    <img src="./img/image (10).png" alt="Restaurant"
+                        class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8" data-aos="fade-up">
+                    <div class="lg:col-span-5 space-y-4">
+                        <h4 class="text-2xl font-serif tracking-wide transition-all duration-300 hover:text-[#F5A623]">
+                            At Your Service</h4>
+                        <p
+                            class="text-xs text-gray-300 leading-relaxed font-light border-l-2 border-transparent hover:border-[#F5A623] pl-4 transition-all duration-300">
+                            The team of the Safe Restaurant aims to exceed all expectations of our guests. Our chef
+                            worked hard to develop a unique menu that matches the main trends of the European cuisine
+                            but still retains its classic at the most demanding clients. Friendly and attentive waiters
+                            will ensure that you will enjoy your time in our restaurant.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="text-[#FBF9F4] py-16 font-sans overflow-hidden pt-[200px]">
+            <div class="mx-auto w-[90%] max-w-[100%]">
+
+                <div class="hidden lg:grid grid-cols-12 gap-8 items-start mb-20">
+                    <div class="col-span-7 col-start-6" data-aos="fade-up">
+                        <h2
+                            class="text-4xl font-serif leading-tight tracking-wide transition-all duration-500 hover:text-[#F5A623]">
+                            Once you try our cuisine and service, you shall never want to visit another restaurant.
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="hidden lg:grid grid-cols-12 gap-8 items-start mb-20">
+                    <div class="lg:col-span-4 space-y-6" data-aos="fade-up">
+                        <div class="w-full overflow-hidden rounded-sm group">
+                            <img src="./img/image (11).png" alt="Restaurant"
+                                class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                        </div>
+                        <p
+                            class="text-[10px] text-[#F5A623] uppercase tracking-widest font-medium max-w-xs leading-relaxed border-l border-[#F5A623]/30 pl-3">
+                            ALL ROOM DECORATION WAS MADE WITH ECOLOGICAL CERTIFIED AND SAFE MATERIALS.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-8 overflow-hidden rounded-sm group" data-aos="fade-up">
+                        <img width="450px" src="./img/image (13).png" alt="Restaurant"
+                            class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                    </div>
+                </div>
+
+                <div class="hidden lg:grid grid-cols-12 gap-8 mb-20">
+                    <div class="lg:col-span-5 lg:col-start-6 space-y-6" data-aos="fade-up">
+                        <h3 class="text-3xl font-serif tracking-wide transition-all duration-300 hover:text-[#F5A623]">
+                            Spend Your Time <br> With Us
+                        </h3>
+                        <p
+                            class="text-xs text-gray-300 leading-relaxed font-light border-l-2 border-transparent hover:border-[#F5A623] pl-4 transition-all duration-300">
+                            If you are looking for an exclusive place to have a romantic dinner, organize a business
+                            meeting, or spend an enjoyable evening with friends, visit Safe Restaurant in Bank Hotel.
+                            With our delicious meals, unique interior design, and atmosphere of comfort and
+                            exquisiteness you shall never want to go to a different restaurant.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="block lg:hidden space-y-12">
+
+                    <div data-aos="fade-up">
+                        <h2 class="text-3xl font-serif leading-tight tracking-wide">
+                            Once you try our cuisine and service, you shall never want to visit another restaurant.
+                        </h2>
+                    </div>
+
+                    <div class="w-full overflow-hidden rounded-sm group" data-aos="fade-up">
+                        <img src="./img/image (13).png" alt="Restaurant"
+                            class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                    </div>
+
+                    <div class="space-y-6" data-aos="fade-up">
+                        <h3 class="text-2xl font-serif tracking-wide">
+                            Spend Your Time <br> With Us
+                        </h3>
+                        <p class="text-xs text-gray-300 leading-relaxed font-light">
+                            If you are looking for an exclusive place to have a romantic dinner, organize a business
+                            meeting, or spend an enjoyable evening with friends, visit Safe Restaurant in Bank Hotel.
+                            With our delicious meals, unique interior design, and atmosphere of comfort and
+                            exquisiteness you shall never want to go to a different restaurant.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4" data-aos="fade-up">
+                        <div class="w-full overflow-hidden rounded-sm group">
+                            <img src="./img/image (11).png" alt="Restaurant"
+                                class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-1000" />
+                        </div>
+                        <p
+                            class="text-[10px] text-[#F5A623] uppercase tracking-widest font-medium leading-relaxed pt-2">
+                            ALL ROOM DECORATION WAS MADE WITH ECOLOGICAL CERTIFIED AND SAFE MATERIALS.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class=" text-white py-12 px-4 sm:px-6 min-h-screen w-full flex items-center mt-[200px]">
+            <div class="container  mx-auto w-[90%] max-w-[100%]">
+                <div class="space-y-4 pt-[-120px]">
+                    <a href="tel:+380322975020" class="inline-block text-2xl font-serif border-b border-[#1e2d24] pb-1">
+                        +38 032 297 50 20
+                    </a>
+                    <div class="text-[10px] uppercase text-white tracking-wider font-sans pl-12">
+                        8 Lystopadovoho <br> Chynu, Lviv
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <h2 class="text-6xl sm:text-7xl font-serif uppercase tracking-wide leading-none relative mt-[50px]">
+                        GET IN
+                        <span class="inline-block text-[#dfb75c] relative mt-2 pl-12">
+                            <span class="absolute left-0 top-1/2 -translate-y-1/2 text-[#dfb75c] text-3xl">✦</span>
+                            TOUCH
+                        </span>
+                    </h2>
+                </div>
+                <div class="flex items-center justify-between gap-4 w-full">
+                    <div
+                        class="hidden sm:flex border border-slate-200 bg-white rounded overflow-hidden w-full max-w-xl h-14">
+                        <div class="flex-1 flex items-center justify-between px-4 border-r border-slate-100">
+                            <span class="text-[10px] uppercase text-slate-500 font-sans">Check In</span>
+                            <span class="text-[#dfb75c] text-xs">▼</span>
+                        </div>
+                        <div class="flex-1 flex items-center justify-between px-4 border-r border-slate-100">
+                            <span class="text-[10px] uppercase text-slate-500 font-sans">Check Out</span>
+                            <span class="text-[#dfb75c] text-xs">▼</span>
+                        </div>
+                        <button type="button"
+                            class="bg-[#24332c] text-white px-8 text-[11px] uppercase font-bold tracking-widest shrink-0">
+                            Book Room
+                        </button>
+                    </div>
+                    <div class="w-[300px] overflow-hidden rounded ml-auto shrink-0">
+                        <img src="./img/jean-philippe-delberghe-T5BF4OyQLwU-unsplash 1.png" alt="Lobby"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class=" text-white bg-[#1B3B36] py-16 px-6 md:px-12 lg:px-20 font-sans">
+        <div class="max-w-7xl mx-auto">
+            <div class="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16">
+                <div class="flex flex-col justify-between lg:min-h-[180px]">
+                    <div>
+                        <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                            <span class="text-[#F5A623] mr-1">/</span>About Us
+                        </h3>
+                        <p class="text-sm leading-relaxed text-white max-w-xs">
+                            The five-star hotel in a beautiful European city with a modern restaurant, conference-hall,
+                            and art-bar.
+                        </p>
+                    </div>
+                    <p class="text-xs  mt-12">©2021 All rights reserved. BankHotel</p>
+                </div>
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                        <span class="text-[#F5A623] mr-1">/</span>New
+                    </h3>
+                    <p class="text-sm leading-relaxed text-[#1e2d24]max-w-xs mb-8">
+                        Sign up to our newsletter not to miss exclusive offers and information about the upcoming
+                        events.
+                    </p>
+                    <div class="relative max-w-xs xl:hidden lg:hidden border py-3.5 pl-4 pr-12 bg-transparent">
+                        <input type="email" placeholder="EMAIL"
+                            class="w-full bg-transparent text-xs tracking-wider uppercase focus:outline-none text-[#FBF9F4] font-light" />
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 text-[#1e2d24]">
+                            <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="1"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                        <span class="text-[#F5A623] mr-1">/</span>Socials
+                    </h3>
+                    <div class="flex flex-col gap-5 text-xs font-semibold tracking-widest">
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">FACEBOOK</a>
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">INSTAGRAM</a>
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">TWITTER</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="block md:hidden text-center">
+                <p class="text-xs text-gray-400 tracking-wide">©2021 All rights reserved. BankHotel</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

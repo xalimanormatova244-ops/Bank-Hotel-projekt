@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./tailwind.config.js">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="./index.js">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>imtixon</title>
+</head>
+
+<body>
+    <div class="bg-[#1B3B36]">
+        <header>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="navbar text-white pt-[20px]">
+                    <div class="navbar-start">
+                        <div class="dropdown flex justify-between">
+                            <div tabindex="0" role="button" class="btn btn-ghost md:hidden ">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 6h16M4 12h8m-8 6h16" />
+                                </svg>
+                            </div>
+                            <ul tabindex="-1"
+                                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow  text-black">
+                                <li><a href="./index.html">Home</a></li>
+                                <li><a>About</a></li>
+                                <li><a href="./rooms.html">Rooms</a></li>
+                                <li><a href="./restaurant.html">Restaurant</a></li>
+                                <li><a>Conference hall</a></li>
+                                <li><a>Contacts</a></li>
+
+                            </ul>
+                        </div>
+                        <a class="btn btn-ghost text-xl">BankHotel</a>
+                    </div>
+                    <div class="navbar-center hidden md:flex">
+                        <ul class="menu menu-horizontal px-1 md:gap-[50px]">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a>About</a></li>
+                            <li><a href="./rooms.html">Rooms</a></li>
+                            <li><a href="./restaurant.html">Restaurant</a></li>
+                            <li class="md:hidden lg:block "><a>Conference hall</a></li>
+                            <li class="lg:hidden md:block "><a>Contacts</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="navbar-end">
+                        <a class="btn hidden md:block">+38 032 297 50 20</a>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+        <main>
+            <section>
+                <div class="container mx-auto w-[90%] max-w-[100%]">
+                    <div class="hero min-h-screen">
+                        <div class="hero-content flex-col-reverse lg:flex-col-reverse">
+                            <div class="imglar">
+                                <img class="md:hidden"
+                                    src="./img/space-copenhagen-the-stratford-architonic-rs-8-03-arcit18 2.png" alt="">
+                                <img width="1000px" class="hidden md:block xl:w-[1200px]"
+                                    src="./img/space-copenhagen-the-stratford-architonic-rs-8-03-arcit18 1 (1).png"
+                                    alt="">
+                                <img class="hidden md:hidden lg:block absolute md:w-[750px] md:top-[770px] xl:w-[900px] xl:top-[477px]"
+                                    src="./img/form.png" alt="">
+                                <img class="absolute bottom-[-5px] left-[350px] md:hidden animate-spin"
+                                    src="./img/button - default (1).png" alt="">
+                            </div>
+
+                            <div class="flex flex-col items-center">
+                                <h1
+                                    class="text-[80px] font-bold font-[Miracle] text-white md:text-[100px] lg:text-[120px] xl:text-[150px] animate-bounce">
+                                    Bank <span class="text-yellow-500">Hotel</span></h1>
+                                <p class="text-yellow-500 text-center">rooms // restaurant // congress hall // wine bar
+                                </p>
+                                <p class="py-6 w-[290px] text-center text-white">
+                                    The luxurious hotel in the most beautiful European city with an exclusive
+                                    restaurant, conference-hall, and art-bar.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class=" text-white min-h-screen py-12 px-4 md:px-12 lg:px-20 relative flex items-center">
+                <div class="container  mx-auto w-[90%] max-w-[100%]">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center w-full">
+
+                        <div class="order-2 md:order-1 flex justify-center" data-aos="fade-right"
+                            data-aos-duration="1000">
+                            <div class="w-full max-w-[400px] aspect-[3/4] overflow-hidden rounded shadow-2xl">
+                                <img src="./img/image.png" alt="Hotel" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+
+                        <div
+                            class="order-1 md:order-2 text-center md:text-left space-y-8 flex flex-col justify-center h-full">
+
+                            <div data-aos="fade-down" data-aos-duration="1000">
+                                <h2 class="text-6xl sm:text-7xl lg:text-8xl font-serif tracking-wide leading-none">
+                                    <span class="text-[#dfb75c] block ">ABOUT</span>
+                                    <span class="text-white block md:pl-12">US</span>
+                                </h2>
+                            </div>
+
+                            <div data-aos="fade-up" data-aos-duration="1000" class="pt-4">
+                                <h3 class="text-2xl sm:text-3xl font-serif text-slate-200 italic mb-4">
+                                    High Quality
+                                </h3>
+                                <p class="text-sm text-slate-300/90 leading-relaxed text-justify md:text-left">
+                                    The hotel was reopened to visitors in 2016. The building was renovated and
+                                    modernized to meet the expectations of the most demanding guests. We offer
+                                    luxurious rooms, numerous facilities, and exceptional service. The hotel is
+                                    located near the city center, which makes it the best option for those who
+                                    travel for business and travel purposes.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="order-3 hidden md:flex justify-end items-start h-full pt-12" data-aos="fade-left"
+                            data-aos-duration="1000">
+                            <div class="w-[80%] aspect-square overflow-hidden rounded shadow-xl">
+                                <img src="./img/space-copenhagen-the-stratford-architonic-jw-25-12-arcit18 1.png"
+                                    alt="Hotel Interior" class="w-full h-full object-cover  ">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+    <main>
+        <section
+            class="bg-[#fcfaf6]  text-[#1e2d24] min-h-screen py-12 px-4 md:px-12 relative flex items-center pt-[300px]">
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="max-w-6xl mx-auto w-full space-y-8">
+                    <div class="relative flex flex-col md:flex-row md:justify-between md:items-start gap-4">
+                        <div class="pt-4 md:pt-0" data-aos="fade-right">
+                            <h2 class="text-5xl md:text-6xl font-serif uppercase tracking-wide">
+                                Rooms <br>
+                                <span class="italic text-slate-600">&</span> Apartments
+                            </h2>
+                        </div>
+                        <div class="max-w-xs md:text-right" data-aos="fade-left">
+                            <p class="text-xs uppercase text-slate-500 tracking-wider">
+                                All room decoration was made with ecological certified and safe materials.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div class="order-1 md:order-2 relative flex justify-center" data-aos="fade-up">
+                            <div class="w-full max-w-[450px] aspect-[4/5] bg-slate-300 rounded overflow-hidden">
+                                <img src="./img/space-copenhagen-the-stratford-architonic-rs-11-30-arcit18 1 (1).png"
+                                    alt="Room" class="w-full h-full object-cover">
+                            </div>
+                            <button
+                                class="absolute bottom-6 right-6 w-20 h-20 bg-[#f3cb46] text-[#1e2d24] text-[11px] uppercase font-bold tracking-wider rounded-full flex items-center justify-center text-center px-2">
+                                Book room
+                            </button>
+                        </div>
+                        <div class="order-2 md:order-1 space-y-6" data-aos="fade-up">
+                            <div class="text-xs text-slate-400 font-mono text-right md:text-left">
+                                01 / 04
+                            </div>
+                            <h3 class="text-3xl font-serif italic text-slate-800">
+                                Superior Twin
+                            </h3>
+                            <div class="flex items-start gap-4">
+                                <button
+                                    class="shrink-0 w-12 h-12 border border-slate-300 rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                    </svg>
+                                </button>
+                                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify">
+                                    The Superior twin is perfect for those who plan to stay long. The spacious and
+                                    bright room is equipped with deluxe Italian furniture and has a beautiful view
+                                    to the historical part of the city. Stylish interior design and comfortable beds
+                                    will make your stay cozy and pleasant.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </section>
+        <section
+            class="bg-[#fcfaf6] pt-[150px] text-[#1e2d24] min-h-screen py-12 px-4 md:px-12 lg:px-20 relative flex items-center overflow-hidden">
+            <div class="mx-auto w-[90%] max-w-[100%]">
+                <header class="relative w-full flex flex-col space-y-4">
+                    <div
+                        class="text-[10px] uppercase text-slate-500 tracking-wider font-sans text-right md:absolute md:top-0 md:right-0">
+                        Art & Congress <br class="hidden md:block"> Halls
+                    </div>
+                    <div class="flex justify-center md:justify-start" data-aos="fade-down">
+                        <h2
+                            class="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-serif uppercase tracking-wide leading-none text-left relative pb-6 md:pb-0">
+                            Our Facil <br>
+                            <span class="inline-block md:pl-24 italic text-slate-700 relative">
+                                <span
+                                    class="absolute -left-12 top-1/2 -translate-y-1/2 text-[#dfb75c] text-3xl md:text-4xl">✦</span>
+                                ities
+                            </span>
+                        </h2>
+                    </div>
+                </header>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pt-6 md:pt-12">
+                    <figure class="col-span-1 md:col-span-5 flex justify-center md:justify-start" data-aos="fade-right">
+                        <div class="w-full max-w-[320px] md:max-w-none aspect-[4/3] overflow-hidden rounded shadow-sm">
+                            <img src="./img/image (2).png" alt="Kitchen" class="w-full h-full object-cover">
+                        </div>
+                    </figure>
+                    <article class="col-span-1 md:col-span-7 flex flex-col items-end md:items-start" data-aos="fade-up">
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-right md:text-left max-w-sm">
+                            Bank Hotel offers you a wide range of additional services and facilities. Visit our
+                            restaurant to try exclusive meals, book a conference hall to organize a business meeting, or
+                            relax in the art-bar.
+                        </p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-[#fcfaf6] text-[#1e2d24] py-8 px-4 md:px-12">
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div>
+                    <section
+                        class="border-b border-slate-200 pb-6 flex items-center pt-[200px] justify-between gap-6 md:gap-12">
+                        <div class="flex items-center gap-8 md:gap-16 w-full">
+                            <div class="w-24 h-24 md:w-32 md:h-32 overflow-hidden rounded shrink-0">
+                                <img src="./img/image (3).png" alt="Conference Hall" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex items-center gap-6 md:gap-12">
+                                <span class="text-xl font-serif text-slate-400">02</span>
+                                <h3 class="text-xl sm:text-2xl lg:text-3xl font-serif text-slate-800">Conference Hall
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="shrink-0">
+                            <svg class="w-8 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </div>
+                    </section>
+                    <section class="border-b border-slate-200 pb-6 flex items-center justify-between gap-6 md:gap-12">
+                        <div class="flex items-center gap-8 md:gap-16 w-full">
+                            <div class="w-24 h-24 md:w-32 md:h-32 overflow-hidden rounded shrink-0">
+                                <img src="./img/image (4).png" alt="Wine Bar" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex items-center gap-6 md:gap-12">
+                                <span class="text-xl font-serif text-slate-400">03</span>
+                                <h3 class="text-xl sm:text-2xl lg:text-3xl font-serif text-slate-800">Wine Bar "Reserve"
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="shrink-0">
+                            <svg class="w-8 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="w-full min-h-screen bg-cover bg-center bg-no-repeat flex items-center py-12 px-4 md:px-12 relative"
+            style="background-image: url('./img/space-copenhagen-the-stratford-architonic-2-ed-reeve-24-arcit18\ 1.png');">
+            <div class="absolute inset-0 bg-black/20"></div>
+            <div class="max-w-6xl mx-auto w-full flex flex-col justify-between min-h-[75vh] relative z-10">
+                <div class="text-left">
+                    <h2
+                        class="text-5xl sm:text-7xl md:text-7xl xl:text-8xl font-serif uppercase tracking-wide leading-none">
+                        <span class="text-[#dfb75c] block">BEST</span>
+                        <span class="text-[#dfb75c] md:text-white block">APARTMENTS</span>
+                    </h2>
+                </div>
+                <div class="max-w-xs self-center md:self-end pt-12">
+                    <p
+                        class="text-[20px] uppercase tracking-widest text-[#dfb75c] font-sans leading-relaxed text-center md:text-right">
+                        All room decoration was made with ecological certified and safe materials.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class=" text-[#1e2d24] py-12 px-4 sm:px-6 min-h-screen w-full flex items-center mt-[200px]">
+            <div class="container  mx-auto w-[90%] max-w-[100%]">
+                <div class="space-y-4 pt-[-120px]">
+                    <a href="tel:+380322975020" class="inline-block text-2xl font-serif border-b border-[#1e2d24] pb-1">
+                        +38 032 297 50 20
+                    </a>
+                    <div class="text-[10px] uppercase text-slate-500 tracking-wider font-sans pl-12">
+                        8 Lystopadovoho <br> Chynu, Lviv
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <h2 class="text-6xl sm:text-7xl font-serif uppercase tracking-wide leading-none relative mt-[50px]">
+                        GET IN
+                        <span class="inline-block text-[#dfb75c] relative mt-2 pl-12">
+                            <span class="absolute left-0 top-1/2 -translate-y-1/2 text-[#dfb75c] text-3xl">✦</span>
+                            TOUCH
+                        </span>
+                    </h2>
+                </div>
+                <div class="flex items-center justify-between gap-4 w-full">
+                    <div
+                        class="hidden sm:flex border border-slate-200 bg-white rounded overflow-hidden w-full max-w-xl h-14">
+                        <div class="flex-1 flex items-center justify-between px-4 border-r border-slate-100">
+                            <span class="text-[10px] uppercase text-slate-500 font-sans">Check In</span>
+                            <span class="text-[#dfb75c] text-xs">▼</span>
+                        </div>
+                        <div class="flex-1 flex items-center justify-between px-4 border-r border-slate-100">
+                            <span class="text-[10px] uppercase text-slate-500 font-sans">Check Out</span>
+                            <span class="text-[#dfb75c] text-xs">▼</span>
+                        </div>
+                        <button type="button"
+                            class="bg-[#24332c] text-white px-8 text-[11px] uppercase font-bold tracking-widest shrink-0">
+                            Book Room
+                        </button>
+                    </div>
+                    <div class="w-[300px] overflow-hidden rounded ml-auto shrink-0">
+                        <img src="./img/jean-philippe-delberghe-T5BF4OyQLwU-unsplash 1.png" alt="Lobby"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-[#1B3B36] text-[#FBF9F4] py-16 px-6 md:px-12 lg:px-20 font-sans">
+        <div class="max-w-7xl mx-auto">
+            <div class="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16">
+                <div class="flex flex-col justify-between lg:min-h-[180px]">
+                    <div>
+                        <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                            <span class="text-[#F5A623] mr-1">/</span>About Us
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-300 max-w-xs">
+                            The five-star hotel in a beautiful European city with a modern restaurant, conference-hall,
+                            and art-bar.
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-12">©2021 All rights reserved. BankHotel</p>
+                </div>
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                        <span class="text-[#F5A623] mr-1">/</span>New
+                    </h3>
+                    <p class="text-sm leading-relaxed text-gray-300 max-w-xs mb-8">
+                        Sign up to our newsletter not to miss exclusive offers and information about the upcoming
+                        events.
+                    </p>
+                    <div class="relative max-w-xs border border-gray-500 py-3.5 pl-4 pr-12 bg-transparent">
+                        <input type="email" placeholder="EMAIL"
+                            class="w-full bg-transparent text-xs tracking-wider uppercase focus:outline-none text-[#FBF9F4] placeholder-gray-400 font-light" />
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400">
+                            <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="1"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                        <span class="text-[#F5A623] mr-1">/</span>Socials
+                    </h3>
+                    <div class="flex flex-col gap-5 text-xs font-semibold tracking-widest">
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">FACEBOOK</a>
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">INSTAGRAM</a>
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">TWITTER</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="block md:hidden text-center">
+                <p class="text-xs text-gray-400 tracking-wide">©2021 All rights reserved. BankHotel</p>
+            </div>
+
+        </div>
+    </footer>
+    <script>
+        AOS.init({
+            once: true,
+        });
+    </script>
+</body>
+
+</html>

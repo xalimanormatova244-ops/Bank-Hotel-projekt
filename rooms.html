@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./tailwind.config.js">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="./index.html">
+    <title>rooms</title>
+</head>
+
+<body>
+    <div class="bg-[#FFFCF6] text-[#1e2d24]">
+        <header>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="navbar text-[#1e2d24]">
+                    <div class="navbar-start">
+                        <div class="dropdown">
+                            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 6h16M4 12h8m-8 6h16" />
+                                </svg>
+                            </div>
+                            <ul tabindex="-1"
+                                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow  text-black">
+                                <li><a href="./index.html">Home</a></li>
+                                <li><a>About</a></li>
+                                <li><a href="./index.html">Rooms</a></li>
+                                <li><a href="./index.html">Restaurant</a></li>
+                                <li><a>Conference hall</a></li>
+                                <li><a>Contacts</a></li>
+
+                            </ul>
+                        </div>
+                        <a class="btn btn-ghost text-xl">BankHotel</a>
+                    </div>
+                    <div class="navbar-center hidden md:flex">
+                        <ul class="menu menu-horizontal px-1 md:gap-[50px]">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a>About</a></li>
+                            <li><a>Rooms</a></li>
+                            <li><a>Restaurant</a></li>
+                            <li><a>Conference hall</a></li>
+                            <li><a>Contacts</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="navbar-end">
+                        <a class="btn hidden md:block">+38 032 297 50 20</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+    </div>
+    <main>
+        <section class="relative w-full h-screen bg-cover bg-center font-sans overflow-hidden"
+            style="background-image: url('./img/image\ \(5\).png');">
+            <div class="mx-auto w-[90%] max-w-[100%] pt-12 md:pt-20">
+                <h1
+                    class="text-[#F5A623] text-5xl md:text-7xl lg:text-[90px] font-serif tracking-tight leading-none animate-bounce [animation-duration:3s]">
+                    Superior <br> twin
+                </h1>
+            </div>
+            <div class="absolute bottom-12 md:bottom-20 left-0 w-full">
+                <div class="mx-auto w-[90%] max-w-[100%] flex items-end justify-between relative">
+                    <p
+                        class="hidden lg:block text-[#F5A623] text-xs uppercase tracking-widest font-medium max-w-xs leading-relaxed">
+                        ALL ROOM DECORATION WAS MADE WITH ECOLOGICAL CERTIFIED AND SAFE MATERIALS.
+                    </p>
+                    <div class="absolute right-0 bottom-[-24px] md:bottom-[-32px] lg:relative lg:bottom-0">
+                        <a href="#"
+                            class="w-24 h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 bg-[#F5A623] hover:bg-[#d9921c] text-[#1B3B36] font-medium text-xs md:text-sm italic rounded-full flex items-center justify-center shadow-lg transition-all duration-300 transform hover:scale-110 animate-pulse [animation-duration:2s]">
+                            Book room
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#1e2d24] text-[#FBF9F4] py-16 font-sans overflow-hidden">
+            <div class="mx-auto w-[90%] max-w-[100%]">
+
+                <div class="hidden lg:grid grid-cols-12 gap-8 items-start mb-24">
+                    <div class="col-span-12 mb-6" data-aos="fade-up">
+                        <div class="inline-block border border-gray-600 rounded-full px-4 py-1 text-xs">
+                            ★ Since 1973
+                        </div>
+                    </div>
+                    <div class="col-span-7" data-aos="fade-up">
+                        <h2 class="text-5xl font-serif leading-tight">
+                            All suites have a unique design because we want our every guest to feel special.
+                        </h2>
+                    </div>
+                    <div class="col-span-4 col-start-9 pt-10" data-aos="fade-up">
+                        <p class="text-sm text-gray-300 leading-relaxed font-light">
+                            The Superior twin would perfectly match the needs of those who plan to stay long. The bright
+                            and airy room is equipped with superior self-italian furniture. Large windows open a
+                            beautiful view to the historical part of the city. Contemporary interior design and
+                            comfortable beds will make your stay cozy and delightful.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="block lg:hidden space-y-6 mb-12" data-aos="fade-up">
+                    <h2 class="text-3xl font-serif leading-tight">
+                        All suites have a unique design because we want our every guest to feel special.
+                    </h2>
+                    <div>
+                        <div class="inline-block border border-gray-600 rounded-full px-4 py-1 text-xs">
+                            ★ Since 1973
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-300 leading-relaxed font-light">
+                        The Superior twin would perfectly match the needs of those who plan to stay long. The bright and
+                        airy room is equipped with superior self-italian furniture. Large windows open a beautiful view
+                        to the historical part of the city. Contemporary interior design and comfortable beds will make
+                        your stay cozy and delightful.
+                    </p>
+                </div>
+
+                <div class="space-y-6" data-aos="fade-up">
+                    <h3 class="text-[#F5A623] text-lg font-medium">
+                        Premier Standard
+                    </h3>
+                    <div class="w-full">
+                        <img src="./img/image (6).png" alt="Premier Standard Room" class="w-full h-auto object-cover" />
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bg-[#FBF9F4] text-[#313F38] py-16 font-sans overflow-hidden">
+            <div class="mx-auto w-[90%] max-w-[100%] relative">
+                <div class="hidden lg:grid grid-cols-12 gap-8 items-start relative pb-12">
+
+                    <div class="absolute left-[45%] top-0 -translate-x-1/2 z-20" data-aos="fade-up">
+                        <div
+                            class="w-24 h-24 border border-gray-300 rounded-full flex items-center justify-center bg-[#FBF9F4]">
+                            <span class="text-[#F5A623] text-xl">★</span>
+                        </div>
+                    </div>
+                    <div class="col-span-5 space-y-8" data-aos="fade-up">
+                        <div class="w-full">
+                            <img src="./img/image (7).png" alt="Bathroom" class="w-full h-auto object-cover" />
+                        </div>
+                        <div class="space-y-6">
+                            <h2 class="text-4xl font-serif tracking-wide">Superior Twin</h2>
+                            <p class="text-xs text-gray-600 leading-relaxed max-w-sm">
+                                All rooms in Bank Hotel have a special charm achieved through a combination of modern
+                                functional design and original 20th century layout.
+                            </p>
+                            <div class="pt-4">
+                                <a href="#"
+                                    class="inline-block border border-gray-400 rounded-full px-6 py-2.5 text-xs font-medium tracking-widest uppercase">
+                                    /BOOK ROOM
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-span-6 col-start-7 space-y-8 pt-24" data-aos="fade-up">
+                        <div class="w-full">
+                            <img src="./img/image (8).png" alt="Bathroom" class="w-full h-auto object-cover" />
+                        </div>
+                        <div class="flex justify-end">
+                            <p class="text-xs text-gray-500 leading-relaxed max-w-sm font-light">
+                                The Superior twin includes two functional zones: a living room with the best Italian
+                                furniture, and an isolated cozy bedroom with a large bed. Here, you will find space both
+                                for work and comfortable rest. Hotel offers supreme comfort and outstanding 24-hour room
+                                service to make sure that the time you spend here is enjoyable and pleasant.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="block lg:hidden space-y-8" data-aos="fade-up">
+                    <div>
+                        <h2 class="text-3xl font-serif tracking-wide">Superior Twin</h2>
+                        <p class="text-xs text-gray-600 leading-relaxed mt-4">
+                            All rooms in Bank Hotel have a special charm achieved through a combination of modern
+                            functional design and original 20th century layout.
+                        </p>
+                    </div>
+                    <div class="w-full">
+                        <img src="./img/image (7).png" alt="Bathroom" class="w-full h-auto object-cover" />
+                    </div>
+                    <div class="flex justify-center py-4">
+                        <div
+                            class="w-20  absolute hidden xl:block left-[20px] h-20 border border-gray-300 rounded-full  items-center justify-center bg-[#FBF9F4]">
+                            <span class="text-[#F5A623] text-lg">★</span>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <p class="text-xs text-gray-500 leading-relaxed font-light">
+                            The Superior twin includes two functional zones: a living room with the best Italian
+                            furniture, and an isolated cozy bedroom with a large bed. Here, you will find space both for
+                            work and comfortable rest. Hotel offers supreme comfort and outstanding 24-hour room service
+                            to make sure that the time you spend here is enjoyable and pleasant.
+                        </p>
+                        <div class="flex justify-end pt-2">
+                            <a href="#"
+                                class="inline-block border border-gray-400 rounded-full px-6 py-2.5 text-xs font-medium tracking-widest uppercase bg-[#313F38] text-[#FBF9F4]">
+                                /BOOK ROOM
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class=" text-[#1e2d24] py-12 px-4 sm:px-6 min-h-screen w-full flex items-center mt-[200px]">
+            <div class="container  mx-auto w-[90%] max-w-[100%]">
+                <div class="space-y-4 pt-[-120px]">
+                    <a href="tel:+380322975020" class="inline-block text-2xl font-serif border-b border-[#1e2d24] pb-1">
+                        +38 032 297 50 20
+                    </a>
+                    <div class="text-[10px] uppercase text-slate-500 tracking-wider font-sans pl-12">
+                        8 Lystopadovoho <br> Chynu, Lviv
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000">
+                    <h2 class="text-6xl sm:text-7xl font-serif uppercase tracking-wide leading-none relative mt-[50px]">
+                        GET IN
+                        <span class="inline-block text-[#dfb75c] relative mt-2 pl-12">
+                            <span class="absolute left-0 top-1/2 -translate-y-1/2 text-[#dfb75c] text-3xl">✦</span>
+                            TOUCH
+                        </span>
+                    </h2>
+                </div>
+                <div class="flex items-center justify-between gap-4 w-full">
+                    <div
+                        class="hidden sm:flex border border-slate-200 bg-white rounded overflow-hidden w-full max-w-xl h-14">
+                        <div class="flex-1 flex items-center justify-between px-4 border-r border-slate-100">
+                            <span class="text-[10px] uppercase text-slate-500 font-sans">Check In</span>
+                            <span class="text-[#dfb75c] text-xs">▼</span>
+                        </div>
+                        <div class="flex-1 flex items-center justify-between px-4 border-r border-slate-100">
+                            <span class="text-[10px] uppercase text-slate-500 font-sans">Check Out</span>
+                            <span class="text-[#dfb75c] text-xs">▼</span>
+                        </div>
+                        <button type="button"
+                            class="bg-[#24332c] text-white px-8 text-[11px] uppercase font-bold tracking-widest shrink-0">
+                            Book Room
+                        </button>
+                    </div>
+                    <div class="w-[300px] overflow-hidden rounded ml-auto shrink-0">
+                        <img src="./img/jean-philippe-delberghe-T5BF4OyQLwU-unsplash 1.png" alt="Lobby"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class=" text-[#1e2d24] py-16 px-6 md:px-12 lg:px-20 font-sans">
+        <div class="max-w-7xl mx-auto">
+            <div class="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16">
+                <div class="flex flex-col justify-between lg:min-h-[180px]">
+                    <div>
+                        <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                            <span class="text-[#F5A623] mr-1">/</span>About Us
+                        </h3>
+                        <p class="text-sm leading-relaxed text-[#1e2d24] max-w-xs">
+                            The five-star hotel in a beautiful European city with a modern restaurant, conference-hall,
+                            and art-bar.
+                        </p>
+                    </div>
+                    <p class="text-xs text-[#1e2d24]  mt-12">©2021 All rights reserved. BankHotel</p>
+                </div>
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                        <span class="text-[#F5A623] mr-1">/</span>New
+                    </h3>
+                    <p class="text-sm leading-relaxed text-[#1e2d24]max-w-xs mb-8">
+                        Sign up to our newsletter not to miss exclusive offers and information about the upcoming
+                        events.
+                    </p>
+                    <div class="relative max-w-xs border text-[#1e2d24] py-3.5 pl-4 pr-12 bg-transparent">
+                        <input type="email" placeholder="EMAIL"
+                            class="w-full bg-transparent text-xs tracking-wider uppercase focus:outline-none text-[#FBF9F4] placeholder-gray-400 font-light" />
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 text-[#1e2d24]">
+                            <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="1"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest font-medium mb-8 flex items-center">
+                        <span class="text-[#F5A623] mr-1">/</span>Socials
+                    </h3>
+                    <div class="flex flex-col gap-5 text-xs font-semibold tracking-widest">
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">FACEBOOK</a>
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">INSTAGRAM</a>
+                        <a href="#" class="hover:text-[#F5A623] transition-colors w-max">TWITTER</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="block md:hidden text-center">
+                <p class="text-xs text-gray-400 tracking-wide">©2021 All rights reserved. BankHotel</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
